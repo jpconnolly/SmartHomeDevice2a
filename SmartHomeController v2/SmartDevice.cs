@@ -13,7 +13,7 @@ namespace SmartHomeController
         private int deviceId;
         private string deviceName;
         private bool status;
-
+        // real 
         // Public properties
         public int DeviceID
         {
@@ -53,5 +53,9 @@ namespace SmartHomeController
             this.Status = false;
         }
 
+        public virtual void GetStatus()
+        {
+            Console.WriteLine($"Device ID: {DeviceID} , Name: {DeviceName}, Status (on or off) : {(Status ? "ON" : "Off")}");
+        }
     }
 }
